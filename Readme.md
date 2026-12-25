@@ -12,12 +12,15 @@ Run php composer to install requirement
 
 Make copy of config-sample.php as config.php and update it.
 
+For Faraz SMS, set `$apiKeys['farazsms']` to your API key, `$receptor['farazsms']` to the destination mobile number, and `$lineNumbers['farazsms']` to your sender line number. Official docs: [docs.farazsms.com](https://docs.farazsms.com).
+
 Create webhook in your [freshping.io](https://freshping.io) `setting > integrations > Webhook`
 
 
 ## Available SMS gateway: 
 * [Kavenegar](https://kavenegar.com)
 * [Clickatell](https://www.clickatell.com)
+* [Faraz SMS](https://farazsms.com)
 
 
 ## Todo
